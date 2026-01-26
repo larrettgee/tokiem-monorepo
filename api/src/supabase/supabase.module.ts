@@ -5,7 +5,7 @@ import { PassportModule } from '@nestjs/passport';
 
 @Global()
 @Module({
-  imports: [PassportModule],
+  imports: [PassportModule.register({ defaultStrategy: 'supabase' })],
   providers: [SupabaseService, SupabaseStrategy],
   exports: [SupabaseService],
 })
